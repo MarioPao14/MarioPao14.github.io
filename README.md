@@ -18,7 +18,7 @@ An animated, responsive portfolio showcasing four systems delivered into product
 
 ## Important distinctions
 
-The interface images use fictional data and are design reconstructions rather than screenshots of confidential applications. Any MES performance figures are self-reported. A sales ordering application with bidirectional SAP Business One integration is in development; it is not counted among the four production systems.
+The interface images use fictional data and are design reconstructions rather than screenshots of confidential applications. Any MES performance figures are self-reported. A field sales ordering application with bidirectional SAP Business One integration is in beta with real sales reps; it is not counted among the four production systems.
 
 ## Deploy
 
