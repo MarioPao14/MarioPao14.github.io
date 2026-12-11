@@ -1,6 +1,6 @@
 # Mario Paolantonio — Industrial Software Portfolio
 
-Live website: https://mariopao14.github.io/
+Live website: https://mariopao14.github.io/ · LinkedIn: https://www.linkedin.com/in/mario1402/
 
 An animated, responsive portfolio showcasing four systems delivered into production:
 - Supplier onboarding and internal administrative workflows
@@ -28,4 +28,3 @@ GitHub Pages publishes from `main` / `(root)`. Open `index.html` to preview the 
 
 - A dedicated, production-safe project narrative per system
 - Additional mobile polish and reduced-motion usability review
-- Optional public contact links approved by the portfolio owner
